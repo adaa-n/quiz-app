@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mind Blown — Quiz</title>
+
+    <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.2/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+<main class="container">
+    <div class="quiz">
+
+        <section id="start-screen">
+            <div class="quiz-icon">🧠</div>
+            <h1>Mind Blown</h1>
+            <p class="subtitle">10 вопросов, которые удивят тебя</p>
+
+            <div class="best-score">
+                <span>🏆</span>
+                <p id="best-score">Лучший результат: 0</p>
+            </div>
+
+            <p id="loading-text">Загружаем вопросы...</p>
+            <p id="error-text"></p>
+
+            <button id="start-button" class="btn btn-primary" disabled>
+                Начать игру
+            </button>
+        </section>
+
+        <section id="question-screen" class="d-none">
+            <div class="question-info">
+                <span id="question-number"></span>
+                <span id="question-category">Mind Blown</span>
+            </div>
+
+            <div class="progress">
+                <div
+                        id="progress-bar"
+                        class="progress-bar"
+                ></div>
+            </div>
+
+            <h2 id="question-text"></h2>
+
+            <div id="answers" class="answers"></div>
+        </section>
+
+        <section id="result-screen" class="d-none">
+            <div class="quiz-icon">🎉</div>
+            <h2>Игра окончена!</h2>
+
+            <p id="result-text"></p>
+            <p id="result-best-score"></p>
+
+            <button id="restart-button" class="btn btn-primary">
+                Играть снова
+            </button>
+
+            <button id="home-button" class="btn btn-outline-secondary">
+                На главную
+            </button>
+        </section>
+
+    </div>
+</main>
+</body>
+
+</html>
